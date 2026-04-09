@@ -1,0 +1,26 @@
+[project]
+name = "salary-oracle"
+version = "0.1.0"
+description = "A salary prediction oracle using ML and LLMs"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas==2.2.2",
+    "numpy>=1.26.0",
+    "scikit-learn==1.3.0",
+    "joblib==1.3.2",
+    "fastapi==0.104.1",
+    "uvicorn==0.24.0",
+    "pydantic==2.4.2",
+    "streamlit==1.28.1",
+    "supabase==1.2.0",
+    "python-dotenv==1.0.0",
+    "requests==2.31.0",
+    "matplotlib==3.7.2",
+    "plotly==5.18.0",
+    "kagglehub",
+    "xgboost",
+    "torch",
+    "transformers",
+    "pillow",
+    "accelerate"
+]
